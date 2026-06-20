@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://travel2-ruddy.vercel.app">🌐 Live Site</a> •
   <a href="https://dashboard-travel2.vercel.app">📊 Dashboard</a> •
-  <a href="https://travel2-api.onrender.com">🔧 API</a>
+  <a href="https://travel2-backend.onrender.com">🔧 API</a>
 </p>
 
 ---
